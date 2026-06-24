@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sutucon Quizzes Challenge - Nền tảng học AI đỉnh cao cho Teens</title>
+  <meta name="description" content="Trải nghiệm thử thách câu hỏi tương tác AI Teen cùng Sư tử Simba thiết kế theo triết lý Brilliant.">
+  <meta name="author" content="Sutucon Team">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='45' fill='%23FF6B00'/><polygon points='50,20 70,75 30,75' fill='%23FFE0B2'/></svg>">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/quiz.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand" id="brand-logo">
+        <div class="brand-icon">
+          <!-- Logo Sư tử hình học thu nhỏ -->
+          <svg viewBox="0 0 200 200" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="90" fill="#FF6B00" />
+            <polygon points="100,35 145,65 145,125 100,155 55,125 55,65" fill="#FFE0B2" />
+            <polygon points="100,105 92,92 108,92" fill="#334155" />
+            <circle cx="80" cy="80" r="8" fill="#1E293B" />
+            <circle cx="120" cy="80" r="8" fill="#1E293B" />
+          </svg>
+        </div>
+        <span class="brand-name">SUTUCON</span>
+      </div>
+      
+      <nav class="nav-menu">
+        <li>
+          <a href="#" class="nav-item active" id="nav-dashboard">
+            <span class="nav-icon">🗺️</span>
+            Bản đồ học tập
+          </a>
+        </li>
+      </nav>
+      
+      <!-- User Gamification Status Widget -->
+      <div class="user-progress-widget">
+        <div class="streak-counter" id="sidebar-streak">
+          <span class="streak-fire">🔥</span> 0 ngày liên tiếp
+        </div>
+        <div class="xp-counter">
+          Tổng tích lũy: <span id="sidebar-xp" style="font-weight: 700; color: var(--text-main);">0 XP</span>
+        </div>
+        <div style="margin-top: 1rem; border-top: 1px solid var(--border-color); padding-top: 0.75rem;">
+          <a href="#" id="btn-reset-progress" style="font-size: 0.75rem; color: var(--text-muted); text-decoration: none; display: flex; align-items: center; gap: 0.25rem;">
+            🔄 Chơi lại từ đầu
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- Main Dynamic Content -->
+    <main class="main-content" id="main-content-area">
+      <!-- Sẽ được điền động bằng JavaScript -->
+      <div style="display: flex; justify-content: center; align-items: center; flex-grow: 1; flex-direction: column; gap: 1rem; color: var(--text-muted);">
+        <div class="spinner" style="width: 40px; height: 40px; border: 4px solid var(--border-color); border-top-color: var(--primary); border-radius: 50%; animation: spin 1s infinite linear;"></div>
+        <p style="font-weight: 600;">Đang khởi tạo thử thách cùng Simba...</p>
+      </div>
+    </main>
+    
+  </div>
+
+  <style>
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- JS Modules Entry Point -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
